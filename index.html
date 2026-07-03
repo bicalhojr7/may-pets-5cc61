@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>May Pets | Excelência em Cuidado Animal</title>
+<meta content="May Pets oferece serviços premium de grooming, consultas e produtos exclusivos para o seu animal de estimação. Profissionalismo e excelência em cada detalhe." name="description"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#354c3b",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "on-surface": "#1a1c1a",
+                    "outline": "#717973",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#c1ecd4",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-container": "#eeeeeb",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "inverse-on-surface": "#f0f1ee",
+                    "surface-container-low": "#f3f4f1",
+                    "on-error": "#ffffff",
+                    "on-background": "#1a1c1a",
+                    "surface-tint": "#3f6653",
+                    "on-primary-fixed": "#002114",
+                    "primary-fixed-dim": "#a5d0b9",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#e4e2e1",
+                    "inverse-primary": "#a5d0b9",
+                    "surface-bright": "#f9faf6",
+                    "on-primary-container": "#86af99",
+                    "surface-variant": "#e2e3e0",
+                    "primary-container": "#1b4332",
+                    "surface": "#f9faf6",
+                    "on-surface-variant": "#414844",
+                    "tertiary": "#262626",
+                    "tertiary-container": "#3c3c3c",
+                    "on-tertiary-container": "#a8a6a6",
+                    "inverse-surface": "#2f312f",
+                    "on-secondary-fixed": "#092012",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "secondary-fixed": "#cee9d3",
+                    "secondary": "#4c6452",
+                    "on-primary": "#ffffff",
+                    "primary": "#012d1d",
+                    "secondary-container": "#cce6d0",
+                    "surface-dim": "#dadad7",
+                    "on-primary-fixed-variant": "#274e3d",
+                    "background": "#f9faf6",
+                    "on-secondary-container": "#506856",
+                    "outline-variant": "#c1c8c2",
+                    "surface-container-highest": "#e2e3e0",
+                    "surface-container-high": "#e8e8e5",
+                    "secondary-fixed-dim": "#b3cdb7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "base": "8px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-sm": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "PetStore",
+      "name": "May Pets",
+      "image": "https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&q=80&w=800&h=600",
+      "telephone": "+55-21-98265-3147",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rio de Janeiro",
+        "addressCountry": "BR"
+      },
+      "priceRange": "$$",
+      "description": "Excelência em grooming e cuidado animal premium."
+    }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-hero-overlay {
+            background: linear-gradient(to bottom, rgba(1, 45, 29, 0.4), rgba(1, 45, 29, 0.8));
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline/10 h-20 flex items-center justify-between">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full flex items-center justify-between">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-headline-sm" style="font-variation-settings: 'FILL' 1;">pets</span>
+<span class="text-headline-md font-headline-md font-bold tracking-tight text-primary">May Pets</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant font-label-md hover:text-secondary transition-colors duration-200" href="#beneficios">Vantagens</a>
+<a class="text-on-surface-variant font-label-md hover:text-secondary transition-colors duration-200" href="#destaque">Serviços</a>
+<a class="text-on-surface-variant font-label-md hover:text-secondary transition-colors duration-200" href="#faq">Dúvidas</a>
+</nav>
+<a class="bg-primary text-on-primary px-6 py-3 rounded hover:opacity-90 transition-opacity font-label-md flex items-center gap-2" href="https://wa.me/5521982653147" target="_blank">
+                Agendar
+            </a>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[85vh] min-h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A high-end, professionally photographed golden retriever being gently bathed in a minimalist white spa environment. The lighting is soft and airy, creating a sophisticated and clean light-mode aesthetic. The composition highlights the premium care and gentle touch characteristic of a luxury pet boutique, featuring calm and warm tones consistent with the dark green brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdIrneSrG-fN40lrtHJvkis1RcN26lrDqNWB2HZVug2Qg2LYHzwNkPUs-XQFY2FjmHQTPPaHI82EsfQyl9VSueSxcH5bTtaUpZcRmj34-nUtXHH8bkIgb8t9cxM4UENxSDXbUi0SJ2w4P9j45AifTr8QMDKKFkMZORQDfXo1c_vDuFJhijAu-MFU-_9ec4omt5oVJnnuYtCFcq0c5o8NnMqMik6aR9rOIjWkl-Hd8fzkxNs9KVjIwrRgOHxgH7hz1_tGSi32dKer4B"/>
+<div class="absolute inset-0 bg-hero-overlay"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="max-w-2xl text-left">
+<h1 class="text-white font-headline-lg-mobile md:text-display-lg font-display-lg mb-6 leading-tight">Profissionalismo e excelência em cada detalhe.</h1>
+<p class="text-white/90 text-body-lg mb-10 max-w-xl">O cuidado que seu pet merece com a qualidade que você confia. Transformamos o ritual de higiene em um momento de bem-estar absoluto.</p>
+<a class="inline-flex items-center justify-center bg-secondary-fixed text-on-secondary-fixed font-label-md px-10 py-5 rounded-lg hover:bg-secondary-fixed-dim transition-all uppercase tracking-widest" href="https://wa.me/5521982653147" target="_blank">
+                        Agendar via WhatsApp
+                    </a>
+</div>
+</div>
+</section>
+<!-- Benefícios Section -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop" id="beneficios">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="p-base bg-secondary-container/30 border border-outline/10 rounded-xl flex flex-col items-start gap-4 h-full group hover:border-primary/20 transition-all">
+<div class="w-12 h-12 bg-primary flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">person_pin</span>
+</div>
+<h3 class="font-headline-sm text-primary">Atendimento Personalizado</h3>
+<p class="text-on-surface-variant font-body-md">Cada pet é único. Desenvolvemos protocolos específicos para as necessidades de cada raça e temperamento.</p>
+</div>
+<div class="p-base bg-secondary-container/30 border border-outline/10 rounded-xl flex flex-col items-start gap-4 h-full group hover:border-primary/20 transition-all">
+<div class="w-12 h-12 bg-primary flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<h3 class="font-headline-sm text-primary">Qualidade Comprovada</h3>
+<p class="text-on-surface-variant font-body-md">Utilizamos apenas produtos de linhas profissionais internacionais, garantindo saúde e brilho excepcional.</p>
+</div>
+<div class="p-base bg-secondary-container/30 border border-outline/10 rounded-xl flex flex-col items-start gap-4 h-full group hover:border-primary/20 transition-all">
+<div class="w-12 h-12 bg-primary flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">star_rate</span>
+</div>
+<h3 class="font-headline-sm text-primary">Excelência no Serviço</h3>
+<p class="text-on-surface-variant font-body-md">Equipe técnica altamente qualificada com certificações nacionais em estética animal avançada.</p>
+</div>
+</div>
+</section>
+<!-- Galeria/Destaque Section -->
+<section class="py-section-gap bg-primary-container text-on-primary" id="destaque">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1">
+<h2 class="font-headline-lg text-secondary-fixed mb-8">Cuidado Especial</h2>
+<p class="text-body-lg text-on-primary/80 mb-10 leading-relaxed">
+                        Nossa abordagem editorial para o grooming transcende o básico. Buscamos ressaltar a beleza natural de cada animal, respeitando sua anatomia e conforto. É mais que um banho; é um compromisso com a longevidade e o estilo do seu companheiro.
+                    </p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+<span class="font-label-md">Dermatologia Preventiva</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+<span class="font-label-md">Cromoterapia durante o Grooming</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+<span class="font-label-md">Ambiente Livre de Estresse</span>
+</li>
+</ul>
+<a class="inline-block border-2 border-secondary-fixed text-secondary-fixed font-label-md px-10 py-4 rounded hover:bg-secondary-fixed hover:text-primary transition-all" href="https://wa.me/5521982653147" target="_blank">
+                        SAIBA MAIS NO WHATSAPP
+                    </a>
+</div>
+<div class="order-1 md:order-2">
+<div class="relative">
+<img class="w-full h-auto rounded-lg shadow-2xl border border-white/10" data-alt="A detailed editorial-style photograph of a healthy, dark-furred dog enjoying a premium toy. The dog is positioned on a clean wooden floor with warm natural sunlight casting sharp shadows, reflecting the 'Modern Classic' luxury boutique aesthetic. The color palette is composed of rich dark greens, soft woods, and bright accents, emphasizing a structured and professional lifestyle feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHvHRd1GdghkUY0rjJU-8bd45irRlaO0okxkcFxt3_MxL_lDm0xYzDRv4cxWYClricbp3be5dxxqFzdBZEbXr0QWFRl-b1Xk4FHheyh0d-D5GLqKaZuJCN2NvRsm1S8W9G4-C12RSmPtDOdwpgi5LqDEnGXTcD7QLBPi0lMhWUgewHbCTjF5rWyhYFMuvzFWicp6S-jSD1AZLer-tPMswn47zgsNqyLgKnWK7Xs7_9RZYWs-YR_grHBiK0LEzJZbUw4DvSfmW54YZB"/>
+<div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-lg shadow-xl hidden lg:block">
+<p class="text-primary font-headline-sm font-bold">100%</p>
+<p class="text-on-surface-variant text-label-sm">Produtos Premium</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop" id="faq">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-headline-lg text-primary text-center mb-16">Dúvidas Frequentes</h2>
+<div class="space-y-4">
+<details class="group border border-outline/10 rounded-lg overflow-hidden">
+<summary class="flex justify-between items-center p-6 bg-surface cursor-pointer list-none hover:bg-surface-container-low transition-colors">
+<span class="font-label-md text-on-surface">Quais serviços vocês oferecem?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="p-6 bg-white border-t border-outline/5">
+<p class="text-on-surface-variant font-body-md">Oferecemos banho terapêutico, tosa na tesoura, tosa da raça, hidratação profunda, escovação de dentes, corte de unhas e consultoria estética para pets.</p>
+</div>
+</details>
+<details class="group border border-outline/10 rounded-lg overflow-hidden">
+<summary class="flex justify-between items-center p-6 bg-surface cursor-pointer list-none hover:bg-surface-container-low transition-colors">
+<span class="font-label-md text-on-surface">Como agendar um horário?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="p-6 bg-white border-t border-outline/5">
+<p class="text-on-surface-variant font-body-md">O agendamento é feito exclusivamente via WhatsApp pelo número (21) 98265-3147. Recomendamos agendar com pelo menos 48h de antecedência.</p>
+</div>
+</details>
+<details class="group border border-outline/10 rounded-lg overflow-hidden">
+<summary class="flex justify-between items-center p-6 bg-surface cursor-pointer list-none hover:bg-surface-container-low transition-colors">
+<span class="font-label-md text-on-surface">Trabalham com produtos premium?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="p-6 bg-white border-t border-outline/5">
+<p class="text-on-surface-variant font-body-md">Sim, utilizamos exclusivamente as melhores linhas do mercado internacional (Hydra, Chris Christensen e Pure Paws) para garantir o melhor resultado dermatológico.</p>
+</div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary">
+<div class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between gap-gutter">
+<div class="flex flex-col gap-6 md:max-w-xs">
+<span class="text-headline-sm font-headline-sm font-bold">May Pets</span>
+<p class="text-body-md text-on-primary/80">
+                    Dedicados à sofisticação e saúde do seu pet. Uma curadoria completa de serviços e cuidados.
+                </p>
+<div class="flex gap-4">
+<a class="hover:text-secondary-fixed transition-colors" href="#"><span class="material-symbols-outlined">social_distance</span></a>
+<a class="hover:text-secondary-fixed transition-colors" href="#"><span class="material-symbols-outlined">camera_indoor</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<nav class="flex flex-col gap-4">
+<span class="text-label-sm uppercase tracking-widest opacity-60">Navegação</span>
+<a class="text-label-sm text-on-primary/80 hover:text-secondary-fixed transition-colors" href="#">Grooming</a>
+<a class="text-label-sm text-on-primary/80 hover:text-secondary-fixed transition-colors" href="#">Consultas</a>
+<a class="text-label-sm text-on-primary/80 hover:text-secondary-fixed transition-colors" href="#">Produtos</a>
+</nav>
+<nav class="flex flex-col gap-4">
+<span class="text-label-sm uppercase tracking-widest opacity-60">Empresa</span>
+<a class="text-label-sm text-on-primary/80 hover:text-secondary-fixed transition-colors" href="#">Sobre Nós</a>
+<a class="text-label-sm text-on-primary/80 hover:text-secondary-fixed transition-colors" href="#">Contato</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4 md:text-right">
+<span class="text-label-sm uppercase tracking-widest opacity-60">Agendamentos</span>
+<a class="font-headline-sm hover:text-secondary-fixed transition-colors" href="tel:+5521982653147">(21) 98265-3147</a>
+<p class="text-on-primary/80 text-label-sm">Rio de Janeiro, RJ</p>
+</div>
+</div>
+<div class="border-t border-white/10 py-8 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center md:text-left">
+<p class="text-label-sm text-on-primary/60">© 2024 May Pets. Excelência em Cuidado Animal.</p>
+</div>
+</footer>
+<script>
+        // Smooth reveal scroll animation
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>
